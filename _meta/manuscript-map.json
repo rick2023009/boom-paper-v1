@@ -1,0 +1,132 @@
+{
+  "title": "boom 论文工程 v1",
+  "updated_at": "2026-03-24",
+  "target_total_words_min": 180000,
+  "target_total_words_max": 220000,
+  "target_total_words_nominal": 200000,
+  "format": "Markdown-first",
+  "writing_mode": "档案研究体",
+  "citation_density": "高强度脚注",
+  "main_text_scope": "纯内容正文+方法附录",
+  "source_handling": "以分析写作为主，允许大量引文块，但引文块必须被分析吸收",
+  "volumes": [
+    {
+      "volume_id": "vol-00",
+      "slug": "vol-00-introduction",
+      "title": "总导论与方法附录",
+      "target_words_min": 14000,
+      "target_words_max": 16000,
+      "status": "drafted",
+      "chapters": [
+        {"chapter_id": "00-01", "title": "研究对象、问题与论证范围", "path": "vol-00-introduction/00-01-research-object-scope.md", "target_words": 3800, "status": "drafted"},
+        {"chapter_id": "00-02", "title": "语料边界、证据等级与禁用材料", "path": "vol-00-introduction/00-02-corpus-boundaries-evidence.md", "target_words": 3600, "status": "drafted"},
+        {"chapter_id": "00-03", "title": "卷结构、阅读路径与交叉引用规则", "path": "vol-00-introduction/00-03-reading-path-and-architecture.md", "target_words": 3400, "status": "drafted"},
+        {"chapter_id": "00-04", "title": "方法附录：档案层、检索层与证据清洗", "path": "vol-00-introduction/00-04-method-appendix.md", "target_words": 4200, "status": "drafted"}
+      ]
+    },
+    {
+      "volume_id": "vol-01",
+      "slug": "vol-01-topology",
+      "title": "数据库地层与知识拓扑",
+      "target_words_min": 18000,
+      "target_words_max": 22000,
+      "status": "drafted",
+      "chapters": [
+        {"chapter_id": "01-01", "title": "数据库概貌与内容地形", "path": "vol-01-topology/01-01-database-overview-and-terrain.md", "target_words": 5000, "status": "drafted"},
+        {"chapter_id": "01-02", "title": "从 19 个簇到 5 个研究域", "path": "vol-01-topology/01-02-from-clusters-to-domains.md", "target_words": 4500, "status": "drafted"},
+        {"chapter_id": "01-03", "title": "中心引力：Boom / veryfid 与通用理论的耦合", "path": "vol-01-topology/01-03-gravity-and-coupling.md", "target_words": 5000, "status": "drafted"},
+        {"chapter_id": "01-04", "title": "结构判断：混合型交易知识系统", "path": "vol-01-topology/01-04-final-structural-judgment.md", "target_words": 5500, "status": "drafted"}
+      ]
+    },
+    {
+      "volume_id": "vol-02",
+      "slug": "vol-02-general-trading",
+      "title": "通用交易理论体系",
+      "target_words_min": 30000,
+      "target_words_max": 36000,
+      "status": "outline",
+      "chapters": [
+        {"chapter_id": "02-01", "title": "多时间框架：从 top-down 到执行计划", "path": "vol-02-general-trading/02-01-multi-timeframe-analysis.md", "target_words": 6500, "status": "outline"},
+        {"chapter_id": "02-02", "title": "Brian Shannon 的 VWAP / AVWAP 轴", "path": "vol-02-general-trading/02-02-vwap-avwap.md", "target_words": 6500, "status": "outline"},
+        {"chapter_id": "02-03", "title": "Price Action、教材传统与交易纪律", "path": "vol-02-general-trading/02-03-price-action-and-discipline.md", "target_words": 7000, "status": "outline"},
+        {"chapter_id": "02-04", "title": "市场结构、趋势线与突破回调", "path": "vol-02-general-trading/02-04-structure-trendline-breakout.md", "target_words": 6500, "status": "outline"},
+        {"chapter_id": "02-05", "title": "风险管理、执行习惯与理论底座", "path": "vol-02-general-trading/02-05-risk-management-and-habits.md", "target_words": 6500, "status": "outline"}
+      ]
+    },
+    {
+      "volume_id": "vol-03",
+      "slug": "vol-03-boom-veryfid",
+      "title": "Boom / veryfid 方法体系总论",
+      "target_words_min": 34000,
+      "target_words_max": 40000,
+      "status": "outline",
+      "chapters": [
+        {"chapter_id": "03-01", "title": "方法体系的形成、命名与边界", "path": "vol-03-boom-veryfid/03-01-formation-naming-boundaries.md", "target_words": 7000, "status": "outline"},
+        {"chapter_id": "03-02", "title": "Boom Hunter 总纲与总入口文献", "path": "vol-03-boom-veryfid/03-02-boom-hunter-overview.md", "target_words": 7500, "status": "outline"},
+        {"chapter_id": "03-03", "title": "多时间框架在 Boom 体系中的再编码", "path": "vol-03-boom-veryfid/03-03-mtf-reencoding.md", "target_words": 7000, "status": "outline"},
+        {"chapter_id": "03-04", "title": "模块哲学：BHX、BHXL、COG 与 Tesla Coil", "path": "vol-03-boom-veryfid/03-04-module-philosophy.md", "target_words": 7500, "status": "outline"},
+        {"chapter_id": "03-05", "title": "veryfid 方法主轴的中心命题", "path": "vol-03-boom-veryfid/03-05-central-theses.md", "target_words": 8000, "status": "outline"}
+      ]
+    },
+    {
+      "volume_id": "vol-04",
+      "slug": "vol-04-signals-modules-parameters",
+      "title": "规则、信号、模块与参数",
+      "target_words_min": 30000,
+      "target_words_max": 36000,
+      "status": "outline",
+      "chapters": [
+        {"chapter_id": "04-01", "title": "Entries：进场语法与 setup 策略", "path": "vol-04-signals-modules-parameters/04-01-entries.md", "target_words": 5000, "status": "outline"},
+        {"chapter_id": "04-02", "title": "Signals：信号词典与行为语法", "path": "vol-04-signals-modules-parameters/04-02-signals.md", "target_words": 5000, "status": "outline"},
+        {"chapter_id": "04-03", "title": "Support and Resistance：结构带与压力区", "path": "vol-04-signals-modules-parameters/04-03-support-resistance.md", "target_words": 5500, "status": "outline"},
+        {"chapter_id": "04-04", "title": "BHX / BHXL / COG / Tesla Coil 的模块工学", "path": "vol-04-signals-modules-parameters/04-04-module-engineering.md", "target_words": 6000, "status": "outline"},
+        {"chapter_id": "04-05", "title": "参数语义、preset 逻辑与 settings / alerts", "path": "vol-04-signals-modules-parameters/04-05-parameters-and-presets.md", "target_words": 5500, "status": "outline"},
+        {"chapter_id": "04-06", "title": "模块联动、进出场与复盘机制", "path": "vol-04-signals-modules-parameters/04-06-module-integration.md", "target_words": 6000, "status": "outline"}
+      ]
+    },
+    {
+      "volume_id": "vol-05",
+      "slug": "vol-05-visual-pedagogy",
+      "title": "图像教学与案例表达",
+      "target_words_min": 20000,
+      "target_words_max": 24000,
+      "status": "outline",
+      "chapters": [
+        {"chapter_id": "05-01", "title": "图像教学语言的形成：视觉压缩与结构传递", "path": "vol-05-visual-pedagogy/05-01-visual-compression.md", "target_words": 5000, "status": "outline"},
+        {"chapter_id": "05-02", "title": "“signal of move” 与 “enter the pullback” 的句法", "path": "vol-05-visual-pedagogy/05-02-signal-of-move.md", "target_words": 5500, "status": "outline"},
+        {"chapter_id": "05-03", "title": "案例图、节奏图与结构图的不同职责", "path": "vol-05-visual-pedagogy/05-03-case-rhythm-structure-images.md", "target_words": 5500, "status": "outline"},
+        {"chapter_id": "05-04", "title": "图像作为知识载体的能力与边界", "path": "vol-05-visual-pedagogy/05-04-image-boundaries.md", "target_words": 6000, "status": "outline"}
+      ]
+    },
+    {
+      "volume_id": "vol-06",
+      "slug": "vol-06-community-archive",
+      "title": "社区话语、归档与传播",
+      "target_words_min": 18000,
+      "target_words_max": 22000,
+      "status": "outline",
+      "chapters": [
+        {"chapter_id": "06-01", "title": "wiki / Discord 档案工程与材料保存", "path": "vol-06-community-archive/06-01-archive-engineering.md", "target_words": 5000, "status": "outline"},
+        {"chapter_id": "06-02", "title": "评论、短句、语录与强风格表达", "path": "vol-06-community-archive/06-02-comments-and-quotes.md", "target_words": 5000, "status": "outline"},
+        {"chapter_id": "06-03", "title": "纪念文本、社群身份与 boomhunters 叙事", "path": "vol-06-community-archive/06-03-memorial-and-identity.md", "target_words": 5000, "status": "outline"},
+        {"chapter_id": "06-04", "title": "社区解释如何塑造方法理解", "path": "vol-06-community-archive/06-04-community-hermeneutics.md", "target_words": 5000, "status": "outline"}
+      ]
+    },
+    {
+      "volume_id": "vol-07",
+      "slug": "vol-07-appendices",
+      "title": "附录与索引",
+      "target_words_min": 18000,
+      "target_words_max": 22000,
+      "status": "outline",
+      "chapters": [
+        {"chapter_id": "07-01", "title": "来源索引", "path": "vol-07-appendices/07-01-source-index.md", "target_words": 4000, "status": "outline"},
+        {"chapter_id": "07-02", "title": "family 索引", "path": "vol-07-appendices/07-02-family-index.md", "target_words": 4000, "status": "outline"},
+        {"chapter_id": "07-03", "title": "术语表", "path": "vol-07-appendices/07-03-glossary.md", "target_words": 3500, "status": "outline"},
+        {"chapter_id": "07-04", "title": "引文登记与证据表", "path": "vol-07-appendices/07-04-evidence-register.md", "target_words": 4500, "status": "outline"},
+        {"chapter_id": "07-05", "title": "单源主导主题与证据边界总表", "path": "vol-07-appendices/07-05-boundaries-and-single-source.md", "target_words": 4000, "status": "outline"}
+      ]
+    }
+  ]
+}
+

@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+*.tmp
+*.bak
+.vscode/
+.idea/
+.obsidian/
+
+# pandoc 临时
+*.aux
+*.toc
+
+# 本地编辑产物（如有）
+*~
+*.swp
